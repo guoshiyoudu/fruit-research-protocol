@@ -1,12 +1,22 @@
-[果品有效甜酸双坐标框架_V1.0_定稿.md](https://github.com/user-attachments/files/34879682/_V1.0_.md)
+
 # 果品有效甜酸双坐标框架
 
-### ——关于糖酸比、固酸比定义更新与双坐标报告的开源参考框架
+### Fruit Effective Sweet-Sour Dual-Coordinate Framework
 
-**版本：** 果实有度·有效甜酸双坐标框架 V1.0
-**文献类型：** 开源参考框架（Open Reference Framework）
-**关联文档：**《果品有效酸感建模与评价》（果实有度·有效酸感 V1.0）；《果品有效甜感建模与评价》（果实有度·有效甜感 V1.0）；《糖酸比测量与评价》（果实有度 V1.0）
-**发布日期：** 2026-11-15
+**——关于糖酸比、固酸比定义更新与双坐标报告的开源参考框架**
+*(— An Open Reference Framework for Updating the Definitions of Sugar-Acid and SSC-Acid Ratios and Dual-Coordinate Reporting)*
+
+*   **版本 (Version)：** 果实有度·有效甜酸双坐标框架 V1.0
+*   **文献类型 (Document Type)：** 开源参考框架（Open Reference Framework）
+*   **发布日期 (Release Date)：** 2026-11-16 
+*   **核心突破 (Core Contribution)：** 提出全新的果品有效甜酸双坐标计算公式 *(Proposes a novel dual-coordinate formula for effective sweet-sour perception in fruit)*
+*   **关联文档 (Related Documents)：** 
+    *   [《糖酸比测量与评价》](sugar-acid-ratio-guide.md)
+    *   [《果品有效酸感建模与评价》](fruit-effective-sourness-model-review.md)
+    *   [《果品有效甜感建模与评价》](fruit-effective-sweetness-model-review.md)
+
+---
+
 
 **体例约定：** 全文 log 均指常用对数 log₁₀；下标 i 指糖组分，下标 j 指酸种；凡未另行标注者，S₁、A 均取汁基、25 ℃、I→0。
 

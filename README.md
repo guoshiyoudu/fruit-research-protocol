@@ -5,7 +5,7 @@
 
 ---
 
-## 📚 本仓库收录文章（共 7 篇）
+## 📚 本仓库收录文章（共 8 篇）
 
 ### 📄 第一篇：公母梨因果推断与测量
 
@@ -79,5 +79,14 @@
 **发布日期：** 2026-12-10
 
 👉 **[点击阅读全文](fruit-dietary-contraindications-guide.md)**
+
+# 第八篇：果实有度·水果食用功效声称参考（V1.0）
+
+### ——基于功效声称强度与水果食用者自查率的双坐标分级判定
+
+**Fruit Health Claims Reference (V1.0)**
+*— Dual-Coordinate Grading Based on the Strength of Efficacy Claims and Consumer Self-Check Rates*
+
+*
 ---
 *声明：本仓库内容为独立研究者基于文献核查提出的开源学术共识草案（Draft Consensus），仅作学术探讨与同行参考之用，不代表任何官方机构标准。*

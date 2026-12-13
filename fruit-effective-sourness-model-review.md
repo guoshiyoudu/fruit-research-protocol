@@ -9,10 +9,7 @@
     *   [《糖酸比测量与评价：一项基于文献核查的方法学审视》](sugar-acid-ratio-guide.md)
     *   [《果品有效酸感建模与评价》](fruit-effective-sourness-model-review.md)
 
----
 
-*(此处粘贴正文内容)*
----
 
 ## 声明与边界
 
